@@ -1,0 +1,37 @@
+@model EMS.Models.Employee
+@{
+    ViewData["Title"] = "Détails de l'employé";
+}
+
+<h2>@ViewData["Title"]</h2>
+
+<div class="card shadow p-3 mb-3">
+    <div class="card-body">
+        @if (!string.IsNullOrEmpty(Model.PhotoPath))
+        {
+            <img src="@Model.PhotoPath" alt="Photo de @Model.Name" class="img-thumbnail mb-3" style="max-width:200px;" />
+        }
+        <h4 class="card-title">@Model.Name</h4>
+        
+        <p class="card-text"><strong>Email :</strong> @Model.Email</p>
+        <p class="card-text"><strong>Poste :</strong> @Model.Position</p>
+        <p class="card-text"><strong>Salaire :</strong> @Model.Salary €</p>
+        
+        
+        <p class="card-text">
+            <strong>Date d'embauche :</strong> 
+            @Model.HireDate.ToString("dd MMMM yyyy")
+        </p>
+
+        @if (!string.IsNullOrEmpty(Model.CvPath))
+        {
+            <a asp-action="ViewPdf" asp-route-id="@Model.Id" class="btn btn-info mt-2" target="_blank">Voir le CV PDF</a>
+        }
+    </div>
+</div>
+
+<div class="d-flex gap-2 mt-3">
+    <a asp-action="Edit" asp-route-id="@Model.Id" class="btn btn-primary">Modifier</a>
+    <a asp-action="Delete" asp-route-id="@Model.Id" class="btn btn-danger">Supprimer</a>
+    <a asp-action="Index" class="btn btn-secondary">Retour à la liste</a>
+</div>

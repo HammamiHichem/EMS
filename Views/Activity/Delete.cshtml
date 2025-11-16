@@ -1,0 +1,48 @@
+@model EMS.Models.Activity
+
+@{
+    ViewData["Title"] = "Supprimer l'Activité";
+}
+
+<h1>Supprimer l'Activité</h1>
+
+<h3>Êtes-vous sûr de vouloir supprimer cette activité ?</h3>
+<hr />
+
+<div>
+    <dl class="row">
+        <dt class="col-sm-3">
+            @Html.DisplayNameFor(model => model.Employee)
+        </dt>
+        <dd class="col-sm-9">
+            @Html.DisplayFor(model => model.Employee!.Name)
+        </dd>
+        
+        <dt class="col-sm-3">
+            @Html.DisplayNameFor(model => model.Project)
+        </dt>
+        <dd class="col-sm-9">
+            @Html.DisplayFor(model => model.Project!.Name)
+        </dd>
+
+        <dt class="col-sm-3">
+            @Html.DisplayNameFor(model => model.HoursWorked)
+        </dt>
+        <dd class="col-sm-9">
+            @Html.DisplayFor(model => model.HoursWorked) Heures
+        </dd>
+        
+        <dt class="col-sm-3">
+            @Html.DisplayNameFor(model => model.Date)
+        </dt>
+        <dd class="col-sm-9">
+            @Model.Date.ToString("dd MMMM yyyy")
+        </dd>
+    </dl>
+    
+    <form asp-action="Delete">
+        <input type="hidden" asp-for="Id" />
+        <input type="submit" value="Supprimer" class="btn btn-danger" />
+        <a asp-action="Index" class="btn btn-secondary ms-2">Annuler</a>
+    </form>
+</div>

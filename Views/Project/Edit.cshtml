@@ -1,0 +1,56 @@
+@model EMS.Models.Project
+
+@{
+    ViewData["Title"] = "Modifier le Projet";
+}
+
+<h1>Modifier le Projet</h1>
+<hr />
+
+<div class="row">
+    <div class="col-md-4">
+        <form asp-action="Edit">
+            <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+            <input type="hidden" asp-for="Id" />
+            
+          
+            <div class="form-group mb-3">
+                <label asp-for="Name" class="control-label"></label>
+                <input asp-for="Name" class="form-control" />
+                <span asp-validation-for="Name" class="text-danger"></span>
+            </div>
+
+            <div class="form-group mb-3">
+                <label asp-for="HourlyRate" class="control-label"></label>
+                <div class="input-group">
+                    <input asp-for="HourlyRate" type="number" step="0.01" class="form-control" />
+                    <span class="input-group-text">DT/h</span>
+                </div>
+                <span asp-validation-for="HourlyRate" class="text-danger"></span>
+            </div>
+
+           
+            <div class="form-group mb-3">
+                <label asp-for="StartDate" class="control-label"></label>
+                <input asp-for="StartDate" type="date" class="form-control" />
+                <span asp-validation-for="StartDate" class="text-danger"></span>
+            </div>
+
+         
+            <div class="form-group mb-4">
+                <label asp-for="EndDate" class="control-label"></label>
+                <input asp-for="EndDate" type="date" class="form-control" />
+                <span asp-validation-for="EndDate" class="text-danger"></span>
+            </div>
+
+            <div class="form-group">
+                <input type="submit" value="Enregistrer les modifications" class="btn btn-primary" />
+                <a asp-action="Index" class="btn btn-secondary ms-2">Annuler et Retourner</a>
+            </div>
+        </form>
+    </div>
+</div>
+
+@section Scripts {
+    @{await Html.RenderPartialAsync("_ValidationScriptsPartial");}
+}

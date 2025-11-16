@@ -1,0 +1,369 @@
+{
+  "Files": [
+    {
+      "Id": "C:\\Users\\Hichem\\Desktop\\Complete Employee Management System\\EMS\\obj\\Debug\\net8.0\\scopedcss\\projectbundle\\EMS.bundle.scp.css",
+      "PackagePath": "staticwebassets\\EMS.bundle.scp.css"
+    },
+    {
+      "Id": "C:\\Users\\Hichem\\Desktop\\Complete Employee Management System\\EMS\\wwwroot\\css\\site.css",
+      "PackagePath": "staticwebassets\\css\\site.css"
+    },
+    {
+      "Id": "C:\\Users\\Hichem\\Desktop\\Complete Employee Management System\\EMS\\wwwroot\\favicon.ico",
+      "PackagePath": "staticwebassets\\favicon.ico"
+    },
+    {
+      "Id": "C:\\Users\\Hichem\\Desktop\\Complete Employee Management System\\EMS\\wwwroot\\js\\site.js",
+      "PackagePath": "staticwebassets\\js\\site.js"
+    },
+    {
+      "Id": "C:\\Users\\Hichem\\Desktop\\Complete Employee Management System\\EMS\\wwwroot\\lib\\bootstrap\\LICENSE",
+      "PackagePath": "staticwebassets\\lib\\bootstrap"
+    },
+    {
+      "Id": "C:\\Users\\Hichem\\Desktop\\Complete Employee Management System\\EMS\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css"
+    },
+    {
+      "Id": "C:\\Users\\Hichem\\Desktop\\Complete Employee Management System\\EMS\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Hichem\\Desktop\\Complete Employee Management System\\EMS\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css"
+    },
+    {
+      "Id": "C:\\Users\\Hichem\\Desktop\\Complete Employee Management System\\EMS\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Hichem\\Desktop\\Complete Employee Management System\\EMS\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\Hichem\\Desktop\\Complete Employee Management System\\EMS\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Hichem\\Desktop\\Complete Employee Management System\\EMS\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\Hichem\\Desktop\\Complete Employee Management System\\EMS\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Hichem\\Desktop\\Complete Employee Management System\\EMS\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css"
+    },
+    {
+      "Id": "C:\\Users\\Hichem\\Desktop\\Complete Employee Management System\\EMS\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Hichem\\Desktop\\Complete Employee Management System\\EMS\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css"
+    },
+    {
+      "Id": "C:\\Users\\Hichem\\Desktop\\Complete Employee Management System\\EMS\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Hichem\\Desktop\\Complete Employee Management System\\EMS\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\Hichem\\Desktop\\Complete Employee Management System\\EMS\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Hichem\\Desktop\\Complete Employee Management System\\EMS\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\Hichem\\Desktop\\Complete Employee Management System\\EMS\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Hichem\\Desktop\\Complete Employee Management System\\EMS\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css"
+    },
+    {
+      "Id": "C:\\Users\\Hichem\\Desktop\\Complete Employee Management System\\EMS\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Hichem\\Desktop\\Complete Employee Management System\\EMS\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css"
+    },
+    {
+      "Id": "C:\\Users\\Hichem\\Desktop\\Complete Employee Management System\\EMS\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Hichem\\Desktop\\Complete Employee Management System\\EMS\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\Hichem\\Desktop\\Complete Employee Management System\\EMS\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Hichem\\Desktop\\Complete Employee Management System\\EMS\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\Hichem\\Desktop\\Complete Employee Management System\\EMS\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Hichem\\Desktop\\Complete Employee Management System\\EMS\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.css"
+    },
+    {
+      "Id": "C:\\Users\\Hichem\\Desktop\\Complete Employee Management System\\EMS\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Hichem\\Desktop\\Complete Employee Management System\\EMS\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.min.css"
+    },
+    {
+      "Id": "C:\\Users\\Hichem\\Desktop\\Complete Employee Management System\\EMS\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Hichem\\Desktop\\Complete Employee Management System\\EMS\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\Hichem\\Desktop\\Complete Employee Management System\\EMS\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Hichem\\Desktop\\Complete Employee Management System\\EMS\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\Hichem\\Desktop\\Complete Employee Management System\\EMS\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Hichem\\Desktop\\Complete Employee Management System\\EMS\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js"
+    },
+    {
+      "Id": "C:\\Users\\Hichem\\Desktop\\Complete Employee Management System\\EMS\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Hichem\\Desktop\\Complete Employee Management System\\EMS\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js"
+    },
+    {
+      "Id": "C:\\Users\\Hichem\\Desktop\\Complete Employee Management System\\EMS\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Hichem\\Desktop\\Complete Employee Management System\\EMS\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js"
+    },
+    {
+      "Id": "C:\\Users\\Hichem\\Desktop\\Complete Employee Management System\\EMS\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Hichem\\Desktop\\Complete Employee Management System\\EMS\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js"
+    },
+    {
+      "Id": "C:\\Users\\Hichem\\Desktop\\Complete Employee Management System\\EMS\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Hichem\\Desktop\\Complete Employee Management System\\EMS\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.js"
+    },
+    {
+      "Id": "C:\\Users\\Hichem\\Desktop\\Complete Employee Management System\\EMS\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Hichem\\Desktop\\Complete Employee Management System\\EMS\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.min.js"
+    },
+    {
+      "Id": "C:\\Users\\Hichem\\Desktop\\Complete Employee Management System\\EMS\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.min.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Hichem\\Desktop\\Complete Employee Management System\\EMS\\wwwroot\\lib\\jquery-validation-unobtrusive\\LICENSE.txt",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\LICENSE.txt"
+    },
+    {
+      "Id": "C:\\Users\\Hichem\\Desktop\\Complete Employee Management System\\EMS\\wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.js"
+    },
+    {
+      "Id": "C:\\Users\\Hichem\\Desktop\\Complete Employee Management System\\EMS\\wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.min.js"
+    },
+    {
+      "Id": "C:\\Users\\Hichem\\Desktop\\Complete Employee Management System\\EMS\\wwwroot\\lib\\jquery-validation\\LICENSE.md",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\LICENSE.md"
+    },
+    {
+      "Id": "C:\\Users\\Hichem\\Desktop\\Complete Employee Management System\\EMS\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\additional-methods.js"
+    },
+    {
+      "Id": "C:\\Users\\Hichem\\Desktop\\Complete Employee Management System\\EMS\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\additional-methods.min.js"
+    },
+    {
+      "Id": "C:\\Users\\Hichem\\Desktop\\Complete Employee Management System\\EMS\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\jquery.validate.js"
+    },
+    {
+      "Id": "C:\\Users\\Hichem\\Desktop\\Complete Employee Management System\\EMS\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\jquery.validate.min.js"
+    },
+    {
+      "Id": "C:\\Users\\Hichem\\Desktop\\Complete Employee Management System\\EMS\\wwwroot\\lib\\jquery\\LICENSE.txt",
+      "PackagePath": "staticwebassets\\lib\\jquery\\LICENSE.txt"
+    },
+    {
+      "Id": "C:\\Users\\Hichem\\Desktop\\Complete Employee Management System\\EMS\\wwwroot\\lib\\jquery\\dist\\jquery.js",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.js"
+    },
+    {
+      "Id": "C:\\Users\\Hichem\\Desktop\\Complete Employee Management System\\EMS\\wwwroot\\lib\\jquery\\dist\\jquery.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.min.js"
+    },
+    {
+      "Id": "C:\\Users\\Hichem\\Desktop\\Complete Employee Management System\\EMS\\wwwroot\\lib\\jquery\\dist\\jquery.min.map",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.min.map"
+    },
+    {
+      "Id": "C:\\Users\\Hichem\\Desktop\\Complete Employee Management System\\EMS\\wwwroot\\uploads\\cvs\\1b0d5117-b957-4625-b9d1-ae2322faa4c7_Cv_Hichem Hammami_Fr.pdf",
+      "PackagePath": "staticwebassets\\uploads\\cvs\\1b0d5117-b957-4625-b9d1-ae2322faa4c7_Cv_Hichem Hammami_Fr.pdf"
+    },
+    {
+      "Id": "C:\\Users\\Hichem\\Desktop\\Complete Employee Management System\\EMS\\wwwroot\\uploads\\cvs\\27e8fbfc-d62b-4467-adca-bbfec65722e7_CV_Hichem_HAMMAMI_Fr (1).pdf",
+      "PackagePath": "staticwebassets\\uploads\\cvs\\27e8fbfc-d62b-4467-adca-bbfec65722e7_CV_Hichem_HAMMAMI_Fr (1).pdf"
+    },
+    {
+      "Id": "C:\\Users\\Hichem\\Desktop\\Complete Employee Management System\\EMS\\wwwroot\\uploads\\cvs\\3af3b8bd-f64a-4e02-bc27-bfc93186bc94_CV__Hichem_HAMMAMI.pdf",
+      "PackagePath": "staticwebassets\\uploads\\cvs\\3af3b8bd-f64a-4e02-bc27-bfc93186bc94_CV__Hichem_HAMMAMI.pdf"
+    },
+    {
+      "Id": "C:\\Users\\Hichem\\Desktop\\Complete Employee Management System\\EMS\\wwwroot\\uploads\\cvs\\3b9962c9-5f05-4995-9ac8-df5349da3afc_CV_Hichem_HAMMAMI_En.pdf",
+      "PackagePath": "staticwebassets\\uploads\\cvs\\3b9962c9-5f05-4995-9ac8-df5349da3afc_CV_Hichem_HAMMAMI_En.pdf"
+    },
+    {
+      "Id": "C:\\Users\\Hichem\\Desktop\\Complete Employee Management System\\EMS\\wwwroot\\uploads\\cvs\\3ecb67f3-83d7-4977-a352-494842f09276_CV_Hichem_HAMMAMI_En.pdf",
+      "PackagePath": "staticwebassets\\uploads\\cvs\\3ecb67f3-83d7-4977-a352-494842f09276_CV_Hichem_HAMMAMI_En.pdf"
+    },
+    {
+      "Id": "C:\\Users\\Hichem\\Desktop\\Complete Employee Management System\\EMS\\wwwroot\\uploads\\cvs\\53012408-da3f-4e1a-9d08-89f5fa893259_CV_Hichem_HAMMAMI_Fr.pdf",
+      "PackagePath": "staticwebassets\\uploads\\cvs\\53012408-da3f-4e1a-9d08-89f5fa893259_CV_Hichem_HAMMAMI_Fr.pdf"
+    },
+    {
+      "Id": "C:\\Users\\Hichem\\Desktop\\Complete Employee Management System\\EMS\\wwwroot\\uploads\\cvs\\798b8427-25b8-404f-88dc-cd80ed615cd6_CV__Hichem_HAMMAMI.pdf",
+      "PackagePath": "staticwebassets\\uploads\\cvs\\798b8427-25b8-404f-88dc-cd80ed615cd6_CV__Hichem_HAMMAMI.pdf"
+    },
+    {
+      "Id": "C:\\Users\\Hichem\\Desktop\\Complete Employee Management System\\EMS\\wwwroot\\uploads\\cvs\\88e4e4ab-bfba-4a2e-8697-3d9af9e1d53d_Cv_Hichem Hammami_Fr.pdf",
+      "PackagePath": "staticwebassets\\uploads\\cvs\\88e4e4ab-bfba-4a2e-8697-3d9af9e1d53d_Cv_Hichem Hammami_Fr.pdf"
+    },
+    {
+      "Id": "C:\\Users\\Hichem\\Desktop\\Complete Employee Management System\\EMS\\wwwroot\\uploads\\cvs\\CV_2025-02-24_Hichem_HAMMAMI.pdf",
+      "PackagePath": "staticwebassets\\uploads\\cvs\\CV_2025-02-24_Hichem_HAMMAMI.pdf"
+    },
+    {
+      "Id": "C:\\Users\\Hichem\\Desktop\\Complete Employee Management System\\EMS\\wwwroot\\uploads\\cvs\\CV__Hichem_HAMMAMI.pdf",
+      "PackagePath": "staticwebassets\\uploads\\cvs\\CV__Hichem_HAMMAMI.pdf"
+    },
+    {
+      "Id": "C:\\Users\\Hichem\\Desktop\\Complete Employee Management System\\EMS\\wwwroot\\uploads\\cvs\\c991d75c-2cfe-48e1-b86a-9c747066294b_CV_Hichem_HAMMAMI_Fr (1).pdf",
+      "PackagePath": "staticwebassets\\uploads\\cvs\\c991d75c-2cfe-48e1-b86a-9c747066294b_CV_Hichem_HAMMAMI_Fr (1).pdf"
+    },
+    {
+      "Id": "C:\\Users\\Hichem\\Desktop\\Complete Employee Management System\\EMS\\wwwroot\\uploads\\cvs\\d9438b45-43e6-45ee-93fe-10c2f4bad6ea_CV_Hichem_HAMMAMI_Fr (1).pdf",
+      "PackagePath": "staticwebassets\\uploads\\cvs\\d9438b45-43e6-45ee-93fe-10c2f4bad6ea_CV_Hichem_HAMMAMI_Fr (1).pdf"
+    },
+    {
+      "Id": "C:\\Users\\Hichem\\Desktop\\Complete Employee Management System\\EMS\\wwwroot\\uploads\\cvs\\fff1e00d-a78a-4492-ac27-2993c3f42031_CV_Hichem_HAMMAMI_En.pdf",
+      "PackagePath": "staticwebassets\\uploads\\cvs\\fff1e00d-a78a-4492-ac27-2993c3f42031_CV_Hichem_HAMMAMI_En.pdf"
+    },
+    {
+      "Id": "C:\\Users\\Hichem\\Desktop\\Complete Employee Management System\\EMS\\wwwroot\\uploads\\photos\\1a2cc287-f41b-4211-8437-383d9a23e464_IMG_20221024_142556.jpg",
+      "PackagePath": "staticwebassets\\uploads\\photos\\1a2cc287-f41b-4211-8437-383d9a23e464_IMG_20221024_142556.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Hichem\\Desktop\\Complete Employee Management System\\EMS\\wwwroot\\uploads\\photos\\1d809f77-ed82-4de8-81dc-98cc28cc6880_4a26f9cf-69ea-4dd5-b7f6-6ae839f9f30a.jpeg",
+      "PackagePath": "staticwebassets\\uploads\\photos\\1d809f77-ed82-4de8-81dc-98cc28cc6880_4a26f9cf-69ea-4dd5-b7f6-6ae839f9f30a.jpeg"
+    },
+    {
+      "Id": "C:\\Users\\Hichem\\Desktop\\Complete Employee Management System\\EMS\\wwwroot\\uploads\\photos\\2f28d15e-f6b2-438f-bb49-a9072cd2e681_IMG_20221024_142556.jpg",
+      "PackagePath": "staticwebassets\\uploads\\photos\\2f28d15e-f6b2-438f-bb49-a9072cd2e681_IMG_20221024_142556.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Hichem\\Desktop\\Complete Employee Management System\\EMS\\wwwroot\\uploads\\photos\\3b1c6681-18bf-4ade-b4b2-fe13b051c3e2_IMG_20221024_142556.jpg",
+      "PackagePath": "staticwebassets\\uploads\\photos\\3b1c6681-18bf-4ade-b4b2-fe13b051c3e2_IMG_20221024_142556.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Hichem\\Desktop\\Complete Employee Management System\\EMS\\wwwroot\\uploads\\photos\\46b9cd06-16aa-4406-b5a6-319eaa4dc223_4a26f9cf-69ea-4dd5-b7f6-6ae839f9f30a.jpeg",
+      "PackagePath": "staticwebassets\\uploads\\photos\\46b9cd06-16aa-4406-b5a6-319eaa4dc223_4a26f9cf-69ea-4dd5-b7f6-6ae839f9f30a.jpeg"
+    },
+    {
+      "Id": "C:\\Users\\Hichem\\Desktop\\Complete Employee Management System\\EMS\\wwwroot\\uploads\\photos\\4a26f9cf-69ea-4dd5-b7f6-6ae839f9f30a.jpeg",
+      "PackagePath": "staticwebassets\\uploads\\photos\\4a26f9cf-69ea-4dd5-b7f6-6ae839f9f30a.jpeg"
+    },
+    {
+      "Id": "C:\\Users\\Hichem\\Desktop\\Complete Employee Management System\\EMS\\wwwroot\\uploads\\photos\\4aa805a9-e085-487c-b2b8-1fbf1510eb36_IMG_20221024_142556.jpg",
+      "PackagePath": "staticwebassets\\uploads\\photos\\4aa805a9-e085-487c-b2b8-1fbf1510eb36_IMG_20221024_142556.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Hichem\\Desktop\\Complete Employee Management System\\EMS\\wwwroot\\uploads\\photos\\81b87967-94fd-49ac-8f54-63223900257e_IMG_20221024_142556.jpg",
+      "PackagePath": "staticwebassets\\uploads\\photos\\81b87967-94fd-49ac-8f54-63223900257e_IMG_20221024_142556.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Hichem\\Desktop\\Complete Employee Management System\\EMS\\wwwroot\\uploads\\photos\\8d470314-2053-4676-9dfc-d08e67ede9ce_4a26f9cf-69ea-4dd5-b7f6-6ae839f9f30a.jpeg",
+      "PackagePath": "staticwebassets\\uploads\\photos\\8d470314-2053-4676-9dfc-d08e67ede9ce_4a26f9cf-69ea-4dd5-b7f6-6ae839f9f30a.jpeg"
+    },
+    {
+      "Id": "C:\\Users\\Hichem\\Desktop\\Complete Employee Management System\\EMS\\wwwroot\\uploads\\photos\\8ed79a70-3c57-48de-9ac0-9aa25ecbbb99_IMG_20221024_142556.jpg",
+      "PackagePath": "staticwebassets\\uploads\\photos\\8ed79a70-3c57-48de-9ac0-9aa25ecbbb99_IMG_20221024_142556.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Hichem\\Desktop\\Complete Employee Management System\\EMS\\wwwroot\\uploads\\photos\\8f91699b-dfc6-4a11-b4a9-6ad620cc7184_4a26f9cf-69ea-4dd5-b7f6-6ae839f9f30a.jpeg",
+      "PackagePath": "staticwebassets\\uploads\\photos\\8f91699b-dfc6-4a11-b4a9-6ad620cc7184_4a26f9cf-69ea-4dd5-b7f6-6ae839f9f30a.jpeg"
+    },
+    {
+      "Id": "C:\\Users\\Hichem\\Desktop\\Complete Employee Management System\\EMS\\wwwroot\\uploads\\photos\\IMG_20221024_142556.jpg",
+      "PackagePath": "staticwebassets\\uploads\\photos\\IMG_20221024_142556.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Hichem\\Desktop\\Complete Employee Management System\\EMS\\wwwroot\\uploads\\photos\\eaa76114-7a22-460a-ac0b-0a87bde9602e_IMG_20221024_142556.jpg",
+      "PackagePath": "staticwebassets\\uploads\\photos\\eaa76114-7a22-460a-ac0b-0a87bde9602e_IMG_20221024_142556.jpg"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.EMS.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.build.EMS.props",
+      "PackagePath": "build\\EMS.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.EMS.props",
+      "PackagePath": "buildMultiTargeting\\EMS.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildTransitive.EMS.props",
+      "PackagePath": "buildTransitive\\EMS.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

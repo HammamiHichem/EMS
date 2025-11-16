@@ -1,0 +1,36 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- Tous les packages Microsoft EF Core sont mis à jour à 8.0.20 pour la cohérence -->
+    <PackageReference Include="ClosedXML" Version="0.105.0" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore" Version="8.0.20" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Design" Version="8.0.20">
+      <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+      <PrivateAssets>all</PrivateAssets>
+    </PackageReference>
+    <!-- In-Memory mis à jour à 8.0.20 pour corriger le conflit 8.0.10 -->
+    <PackageReference Include="Microsoft.EntityFrameworkCore.InMemory" Version="8.0.20" /> 
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Relational" Version="8.0.20" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Tools" Version="8.0.20">
+      <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+      <PrivateAssets>all</PrivateAssets>
+    </PackageReference>
+    <PackageReference Include="MySql.EntityFrameworkCore" Version="8.0.2" />
+    
+    <!-- CONFLIT RÉSOLU : Utilisation d'UN SEUL fournisseur, Pomelo, fixé à la version 8.0.2 compatible .NET 8 / EF Core 8.x -->
+    <PackageReference Include="Pomelo.EntityFrameworkCore.MySql" Version="8.0.2" /> 
+    
+    <!-- CONFLIT RÉSOLU : Suppression de MySql.EntityFrameworkCore 9.0.9 -->
+    <!-- Suppression de Pomelo.EntityFrameworkCore.MySql 9.0.0 -->
+    
+    <!-- Bibliothèque PDF -->
+    <PackageReference Include="QuestPDF" Version="2025.7.4" />
+  </ItemGroup>
+
+</Project>

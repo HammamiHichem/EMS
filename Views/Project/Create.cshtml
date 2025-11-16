@@ -1,0 +1,92 @@
+@model EMS.Models.Project
+
+@{
+    ViewData["Title"] = "Créer un Projet";
+}
+
+<h1>Créer un Projet</h1>
+<hr />
+<div class="row">
+    <div class="col-md-4">
+        <form asp-action="Create">
+            <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+
+            <!-- Name -->
+            <div class="form-group mb-3">
+                <label asp-for="Name" class="control-label"></label>
+                <input asp-for="Name" class="form-control" />
+                <span asp-validation-for="Name" class="text-danger"></span>
+            </div>
+
+            <!-- HourlyRate -->
+            <div class="form-group mb-3">
+                <label asp-for="HourlyRate" class="control-label"></label>
+                <input asp-for="HourlyRate" type="number" step="0.01" class="form-control" />
+                <span asp-validation-for="HourlyRate" class="text-danger"></span>
+            </div>
+
+            <!-- StartDate -->
+            <div class="form-group mb-3">
+                <label asp-for="StartDate" class="control-label"></label>
+                <input asp-for="StartDate" type="date" id="StartDate" class="form-control" />
+                <span asp-validation-for="StartDate" class="text-danger"></span>
+            </div>
+
+            <!-- EndDate -->
+            <div class="form-group mb-4">
+                <label asp-for="EndDate" class="control-label"></label>
+                <input asp-for="EndDate" type="date" id="EndDate" class="form-control" />
+
+                <!-- MESSAGE STYLISÉ AVEC ICÔNE -->
+                <div id="EndDateError" class="alert alert-danger d-flex align-items-center mt-2 py-1" 
+                     style="font-size: 14px; display:none;">
+                    <i class="bi bi-exclamation-triangle-fill me-2"></i>
+                    <span>La date de fin doit être égale ou supérieure à la date de début.</span>
+                </div>
+
+                <span asp-validation-for="EndDate" class="text-danger"></span>
+            </div>
+
+            <!-- Buttons -->
+            <div class="form-group">
+                <input type="submit" value="Créer" class="btn btn-primary" />
+                <a asp-action="Index" class="btn btn-secondary ms-2">Annuler</a>
+            </div>
+        </form>
+    </div>
+</div>
+
+@section Scripts {
+    @{await Html.RenderPartialAsync("_ValidationScriptsPartial");}
+
+    <!-- Bootstrap Icons (si pas encore inclus) -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+
+    <script>
+        const startDateInput = document.getElementById("StartDate");
+        const endDateInput = document.getElementById("EndDate");
+        const errorMsg = document.getElementById("EndDateError");
+
+        // Mettre min dynamique sur EndDate
+        startDateInput.addEventListener("change", function () {
+            endDateInput.min = startDateInput.value;
+            validateDates();
+        });
+
+        // Vérifier en changeant EndDate
+        endDateInput.addEventListener("change", validateDates);
+
+        function validateDates() {
+            const start = startDateInput.value;
+            const end = endDateInput.value;
+
+            if (start && end && end < start) {
+                endDateInput.classList.add("border", "border-danger", "border-2");
+                errorMsg.style.display = "flex";
+            } else {
+                endDateInput.classList.remove("border", "border-danger", "border-2");
+                errorMsg.style.display = "none";
+            }
+        }
+    </script>
+}

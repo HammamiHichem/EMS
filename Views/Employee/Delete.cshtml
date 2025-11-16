@@ -1,0 +1,18 @@
+@model EMS.Models.Employee
+@{
+    ViewData["Title"] = "Supprimer un employé";
+}
+
+<h2>@ViewData["Title"]</h2>
+
+<div class="alert alert-warning">
+    <h4>Es-tu sûr de vouloir supprimer cet employé ?</h4>
+    <p><strong>@Model.Name</strong> - @Model.Position</p>
+    <p>Email : @Model.Email</p>
+</div>
+
+<form asp-action="Delete" method="post">
+    <input type="hidden" asp-for="Id" />
+    <button type="submit" class="btn btn-danger">Supprimer</button>
+    <a asp-action="Index" class="btn btn-secondary">Annuler</a>
+</form>

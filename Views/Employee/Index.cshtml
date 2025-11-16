@@ -1,0 +1,41 @@
+@model IEnumerable<EMS.Models.Employee>
+
+<h2>Liste des employés</h2>
+
+<p>
+    <a asp-action="Create" class="btn btn-success">+ Ajouter un employé</a>
+</p>
+
+<div class="mb-3">
+    <a asp-action="GenerateReport" class="btn btn-primary">
+        <i class="fas fa-file-excel"></i> Télécharger Rapport d'Activité (Excel)
+    </a>
+</div>
+
+<table class="table table-bordered">
+    <thead>
+        <tr>
+            <th>Nom</th>
+            <th>Email</th>
+            <th>Poste</th>
+            <th>Salaire</th>
+            <th>Actions</th>
+        </tr>
+    </thead>
+    <tbody>
+    @foreach (var emp in Model)
+    {
+        <tr>
+            <td>@emp.Name</td>
+            <td>@emp.Email</td>
+            <td>@emp.Position</td>
+            <td>@emp.Salary €</td>
+            <td>
+                <a asp-action="Details" asp-route-id="@emp.Id" class="btn btn-info btn-sm">Détails</a>
+                <a asp-action="Edit" asp-route-id="@emp.Id" class="btn btn-primary btn-sm">Modifier</a>
+                <a asp-action="Delete" asp-route-id="@emp.Id" class="btn btn-danger btn-sm">Supprimer</a>
+            </td>
+        </tr>
+    }
+    </tbody>
+</table>

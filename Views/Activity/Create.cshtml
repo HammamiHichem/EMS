@@ -1,0 +1,62 @@
+@model EMS.Models.Activity
+
+@{
+    ViewData["Title"] = "Créer une Nouvelle Activité";
+}
+
+<h1>Créer une Nouvelle Activité</h1>
+
+<hr />
+<div class="row">
+    <div class="col-md-4">
+        <form asp-action="Create">
+            <div asp-validation-summary="All" class="text-danger"></div>
+            
+            {{ CHAMP EMPLOYE }}
+            <div class="form-group">
+                <label asp-for="EmployeeId" class="control-label">Employé</label>
+                <select asp-for="EmployeeId" class="form-control" asp-items="ViewBag.EmployeeId">
+    <option value="0">-- Sélectionnez un employé --</option>
+</select>
+                <span asp-validation-for="EmployeeId" class="text-danger"></span>
+            </div>
+            <br />
+        
+            {{ CHAMP PROJET }}
+            <div class="form-group">
+                <label asp-for="ProjectId" class="control-label">Projet</label>
+                <select asp-for="ProjectId" class="form-control" asp-items="ViewBag.ProjectId">
+    <option value="0">-- Sélectionnez un projet --</option>
+</select>
+                <span asp-validation-for="ProjectId" class="text-danger"></span>
+            </div>
+            <br />
+        
+            
+            {{ CHAMP HEURES TRAVAILLÉES (CORRECTION STEP) }}
+            <div class="form-group">
+                <label asp-for="HoursWorked" class="control-label">Heures Travaillées (Max 1000)</label>
+                <input asp-for="HoursWorked" class="form-control" type="number" step="1" /> 
+                <span asp-validation-for="HoursWorked" class="text-danger"></span>
+            </div>
+            <br />
+            
+            {{ CHAMP DATE }}
+            <div class="form-group">
+                <label asp-for="Date" class="control-label">Date de l'Activité</label>
+                <input asp-for="Date" class="form-control" type="date" />
+                <span asp-validation-for="Date" class="text-danger"></span>
+            </div>
+            <br />
+            
+            <div class="form-group">
+                <input type="submit" value="Enregistrer l'Activité" class="btn btn-primary" />
+                <a asp-action="Index" class="btn btn-secondary">Annuler et Retour à la Liste</a>
+            </div>
+        </form>
+    </div>
+</div>
+
+@section Scripts {
+    @{await Html.RenderPartialAsync("_ValidationScriptsPartial");}
+}

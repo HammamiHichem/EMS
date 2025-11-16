@@ -1,0 +1,150 @@
+﻿@using EMS.Data
+@inject AppDbContext _context
+
+@{
+    ViewData["Title"] = "Tableau de bord Admin";
+
+    // Récupération des stats dynamiques
+    var employeeCount = _context.Employees.Count();
+    var projectCount = _context.Projects.Count();
+    var activityCount = _context.Activities.Count();
+}
+
+<style>
+    body {
+        background-color: #121212;
+        color: #e0e0e0;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        transition: background-color 0.3s, color 0.3s;
+    }
+
+    .dashboard-container {
+        min-height: 80vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 2rem;
+    }
+
+    .dashboard-row {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 2rem;
+        justify-content: center;
+    }
+
+    .dashboard-card {
+        background: linear-gradient(145deg, #1e1e1e, #272727);
+        border-radius: 15px;
+        box-shadow: 0 8px 25px rgba(0, 0, 0, 0.5);
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+        width: 260px;
+        padding: 2rem 1.5rem;
+        text-align: center;
+        color: #fff;
+        position: relative;
+        overflow: hidden;
+    }
+
+    .dashboard-card:hover {
+        transform: translateY(-10px) scale(1.05);
+        box-shadow: 0 15px 35px rgba(0, 0, 0, 0.7);
+    }
+
+    .dashboard-card i {
+        font-size: 3.5rem;
+        margin-bottom: 1rem;
+    }
+
+    .dashboard-card h5 {
+        font-size: 1.25rem;
+        margin-bottom: 0.5rem;
+    }
+
+    .dashboard-card p {
+        font-size: 0.9rem;
+        color: #b0b0b0;
+        margin-bottom: 1rem;
+    }
+
+    .dashboard-card .stat {
+        font-size: 1.5rem;
+        font-weight: bold;
+        margin-bottom: 1rem;
+    }
+
+    .logout-btn {
+        margin-top: 3rem;
+        text-align: center;
+    }
+
+    .btn-custom {
+        border-radius: 8px;
+        font-weight: bold;
+    }
+</style>
+
+<div class="dashboard-container">
+    <div class="dashboard-content text-center">
+        <h1 class="display-4 fw-bold mb-4">Tableau de bord Admin</h1>
+        <p class="lead text-muted mb-5">Accédez rapidement aux fonctionnalités et statistiques.</p>
+
+        <div class="dashboard-row">
+
+            <!-- Carte Employés -->
+            <div class="dashboard-card border-start border-primary border-4">
+                <i class="bi bi-people-fill text-primary"></i>
+                <h5>Gérer les Employés</h5>
+                <p>Accédez à la liste complète des employés.</p>
+                <div class="stat">@employeeCount</div>
+                <a asp-controller="Employee" asp-action="Index" class="btn btn-primary btn-sm w-100 btn-custom">
+                    Gérer les employés
+                </a>
+            </div>
+
+            <!-- Carte Projets -->
+            <div class="dashboard-card border-start border-success border-4">
+                <i class="bi bi-kanban-fill text-success"></i>
+                <h5>Gérer les Projets</h5>
+                <p>Ajoutez, modifiez ou supprimez les projets.</p>
+                <div class="stat">@projectCount</div>
+                <a asp-controller="Project" asp-action="Index" class="btn btn-success btn-sm w-100 btn-custom">
+                    Gérer les projets
+                </a>
+            </div>
+
+            <!-- Carte Activités -->
+            <div class="dashboard-card border-start border-warning border-4">
+                <i class="bi bi-clipboard-check-fill text-warning"></i>
+                <h5>Gérer les Activités</h5>
+                <p>Suivez et gérez les activités des employés.</p>
+                <div class="stat">@activityCount</div>
+                <a asp-controller="Activity" asp-action="Index" class="btn btn-warning btn-sm w-100 text-dark btn-custom">
+                    Gérer les activités
+                </a>
+            </div>
+
+            <!-- Carte Rapports -->
+            <div class="dashboard-card border-start border-info border-4">
+                <i class="bi bi-file-earmark-text-fill text-info"></i>
+                <h5>Rapports</h5>
+                <p>Générez des rapports PDF ou Excel.</p>
+                <br>   <br>
+                <a asp-controller="Employee" asp-action="GenerateReport" class="btn btn-info btn-sm w-100 text-dark btn-custom">
+                    Générer un rapport
+                </a>
+            </div>
+
+        </div>
+
+        <div class="logout-btn">
+            <a asp-controller="Admin" asp-action="Logout" class="btn btn-outline-light btn-lg mt-4">
+                <i class="bi bi-box-arrow-right me-2"></i> Déconnexion
+            </a>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    @{await Html.RenderPartialAsync("_ValidationScriptsPartial");}
+}

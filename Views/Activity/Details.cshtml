@@ -1,0 +1,62 @@
+@model EMS.Models.Activity
+
+@{
+    ViewData["Title"] = "Détails de l'Activité";
+}
+
+<h1>Détails de l'Activité</h1>
+<hr />
+
+<div>
+    <dl class="row">
+        <dt class="col-sm-3">
+            @Html.DisplayNameFor(model => model.Employee)
+        </dt>
+        <dd class="col-sm-9">
+            @Html.DisplayFor(model => model.Employee!.Name)
+        </dd>
+        
+        <dt class="col-sm-3">
+            @Html.DisplayNameFor(model => model.Project)
+        </dt>
+        <dd class="col-sm-9">
+            @Html.DisplayFor(model => model.Project!.Name)
+        </dd>
+
+        <dt class="col-sm-3">
+            @Html.DisplayNameFor(model => model.HoursWorked)
+        </dt>
+        <dd class="col-sm-9">
+            @Html.DisplayFor(model => model.HoursWorked) Heures
+        </dd>
+        
+        <dt class="col-sm-3">
+            @Html.DisplayNameFor(model => model.Date)
+        </dt>
+        <dd class="col-sm-9">
+            @Model.Date.ToString("dd MMMM yyyy")
+        </dd>
+
+        <dt class="col-sm-3">
+            @Html.DisplayNameFor(model => model.Project!.HourlyRate)
+        </dt>
+        <dd class="col-sm-9">
+            @(Model.Project?.HourlyRate.ToString("N2") ?? "N/A") DT
+        </dd>
+
+        <dt class="col-sm-3">
+            Coût Total (DT)
+        </dt>
+        <dd class="col-sm-9">
+            @{
+                decimal totalCost = Model.HoursWorked * (Model.Project?.HourlyRate ?? 0M);
+                @totalCost.ToString("N2")
+            } DT
+        </dd>
+    </dl>
+</div>
+<hr />
+<div>
+    <a asp-action="Edit" asp-route-id="@Model.Id" class="btn btn-info">Modifier</a>
+    <a asp-action="Index" class="btn btn-secondary ms-2">Retour à la Liste</a>
+</div>
